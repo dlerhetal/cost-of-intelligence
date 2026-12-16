@@ -63285,7 +63285,19 @@
       "effective_per_task_usd": null,
       "verified": true,
       "source": "openrouter.ai/api/v1/models (google/gemini-2.5-flash-lite)"
+    },
+    {
+      "observed_on": "2026-12-16",
+      "provider": "deepseek",
+      "model": "deepseek-v4-pro",
+      "tier": "frontier-reasoning",
+      "input_per_mtok_usd": 0.84683,
+      "output_per_mtok_usd": 1.5228,
+      "tokenizer_factor": 1.0,
+      "effective_per_task_usd": null,
+      "verified": true,
+      "source": "openrouter.ai/api/v1/models (deepseek/deepseek-v4-pro)"
     }
   ],
-  "last_run_at": "2026-12-16T01:14:25.092449+00:00"
+  "last_run_at": "2026-12-16T15:59:30.295735+00:00"
 }
