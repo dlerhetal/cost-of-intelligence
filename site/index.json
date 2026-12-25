@@ -1,13 +1,13 @@
 {
-  "computed_at": "2026-12-24T12:30:21.103159+00:00",
+  "computed_at": "2026-12-25T12:16:12.268798+00:00",
   "frontier_floor": {
-    "effective_per_task_usd": 0.002681,
+    "effective_per_task_usd": 0.002684,
     "input_per_mtok_usd": 0.89,
-    "output_per_mtok_usd": 1.5016,
+    "output_per_mtok_usd": 1.5069,
     "tokenizer_factor": 1.0,
     "provider": "deepseek",
     "model": "deepseek-v4-pro",
-    "observed_on": "2026-12-24"
+    "observed_on": "2026-12-25"
   },
   "budget_floor": {
     "effective_per_task_usd": 0.000286,
